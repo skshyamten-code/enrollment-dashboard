@@ -1,0 +1,25 @@
+{
+  "name": "youtube-dashboard",
+  "version": "1.0.0",
+  "description": "Professional PMRF Dashboard",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "author": "Shyam Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "csv-writer": "^1.6.0",
+    "ejs": "^3.1.10",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.2",
+    "p-limit": "^3.1.0",
+    "socket.io": "^4.8.1",
+    "yt-dlp-exec": "^1.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

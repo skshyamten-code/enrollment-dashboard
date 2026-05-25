@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>PMRF Dashboard</title>
+
+  <link
+    rel="stylesheet"
+    href="/style.css"
+  />
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>
+    Youtube Analytics Dashboard
+  </h1>
+
+  <form
+    action="/youtube-process"
+    method="POST"
+    enctype="multipart/form-data"
+  >
+
+    <input
+      type="file"
+      name="csvFile"
+      required
+    >
+
+    <button type="submit">
+      Upload CSV
+    </button>
+
+  </form>
+
+  <div class="progress-container">
+
+    <div
+      class="progress-bar"
+      id="progressBar"
+    ></div>
+
+  </div>
+
+  <h3 id="progressText">
+    Waiting...
+  </h3>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="/app.js"></script>
+
+</body>
+</html>

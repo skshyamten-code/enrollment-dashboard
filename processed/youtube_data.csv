@@ -1,0 +1,48 @@
+Course ID,YouTube link,Title,Channel,Views,Duration
+noc26-cs12,https://youtu.be/c6YbECRIa_4,Functions and types: 1,NPTEL-NOC IITM,717,00:29:42
+noc26-cs12,https://youtu.be/AJmmdinjb70,Functions and types: 2,NPTEL-NOC IITM,379,00:36:47
+noc26-cs12,https://youtu.be/rj5Mk1oA87Y,Functions and types: 3,NPTEL-NOC IITM,417,00:41:26
+noc26-cs12,https://youtu.be/eHuh_RvicxM,Haskell demo,NPTEL-NOC IITM,300,00:36:23
+noc26-cs12,https://youtu.be/rugQUfPQg3c,Recursive functions: 1,NPTEL-NOC IITM,256,00:27:28
+noc26-cs12,https://youtu.be/YikcBEVdRQU,Recursive functions: 2,NPTEL-NOC IITM,270,00:35:19
+noc26-cs12,https://youtu.be/rnLxpe5Caf8,Lists: 1,NPTEL-NOC IITM,242,00:32:09
+noc26-cs12,https://youtu.be/Q13HW5L8NfI,Lists: 2,NPTEL-NOC IITM,305,00:30:38
+noc26-cs12,https://youtu.be/iw4S2h3-2xw,Lists demo,NPTEL-NOC IITM,524,00:38:16
+noc26-cs12,https://youtu.be/ogd1fFmheao,"Built-in functions on lists, list notations: 1",NPTEL-NOC IITM,202,00:37:33
+noc26-cs12,https://youtu.be/hAPO5yPySwo,"Built-in functions on lists, list notations: 2",NPTEL-NOC IITM,193,00:26:35
+noc26-cs12,https://youtu.be/fx6AvjRzexI,"Char, String, tuples, etc",NPTEL-NOC IITM,213,00:47:45
+noc26-cs12,https://youtu.be/Ok_VgEl-1rA,Haskell demo,NPTEL-NOC IITM,196,00:32:48
+noc26-cs12,https://youtu.be/ndfIacbkp1Y,Higher-order functions,NPTEL-NOC IITM,177,00:43:37
+noc26-cs12,https://youtu.be/D9RuJQNciLI,Folds,NPTEL-NOC IITM,156,00:32:56
+noc26-cs12,https://youtu.be/mVgn0fi0lMQ,More folds,NPTEL-NOC IITM,187,00:46:36
+noc26-cs12,https://youtu.be/Vn7b1Uv8euY,Higher-order functions: demo,NPTEL-NOC IITM,124,00:39:26
+noc26-cs12,https://youtu.be/LpNz_cb5Qt4,Polymorphism and type classes,NPTEL-NOC IITM,196,00:57:27
+noc26-cs12,https://youtu.be/NFHUjB-5-Xg,User-defined data types,NPTEL-NOC IITM,214,00:45:10
+noc26-cs12,https://youtu.be/5xD7pPPNNOw,Demo session: user-defined types,NPTEL-NOC IITM,182,00:24:30
+noc26-cs12,https://youtu.be/Q186AtWuC_g,Demo session: problem solving,NPTEL-NOC IITM,198,00:47:41
+noc26-cs12,https://youtu.be/hXVWbGIuBJU,Recursive data types: 1,NPTEL-NOC IITM,120,00:31:34
+noc26-cs12,https://youtu.be/PJntMmkyxmA,Recursive data types: 2,NPTEL-NOC IITM,100,00:39:51
+noc26-cs12,https://youtu.be/2u_BJ92rg38,Computation as rewriting,NPTEL-NOC IITM,155,00:49:51
+noc26-cs12,https://youtu.be/wvDVNwRnZ6k,Input/output -- basics: 1,NPTEL-NOC IITM,223,00:46:25
+noc26-cs12,https://youtu.be/3G2Ag1mz6rA,Input/output -- basics: 2,NPTEL-NOC IITM,98,00:47:23
+noc26-cs12,https://youtu.be/XG3R4G84340,Input/output -- loops: 1,NPTEL-NOC IITM,93,00:43:46
+noc26-cs12,https://youtu.be/GTfcCJFTej8,Input/output -- loops: 2,NPTEL-NOC IITM,120,00:42:30
+noc26-cs12,https://youtu.be/sZsQJeXJWM8,Measuring efficiency,NPTEL-NOC IITM,97,00:41:08
+noc26-cs12,https://youtu.be/NwXGu2bNOKg,Sorting,NPTEL-NOC IITM,66,00:25:20
+noc26-cs12,https://youtu.be/1lGzWgjRGWE,Merge sort,NPTEL-NOC IITM,68,00:38:29
+noc26-cs12,https://youtu.be/QtVMz8K6BZE,Quick sort,NPTEL-NOC IITM,87,00:23:27
+noc26-cs12,https://youtu.be/MLazJGcaktM,Exploring graphs -- connectedness,NPTEL-NOC IITM,86,00:34:15
+noc26-cs12,https://youtu.be/FdoWiVuemEU,Exploring graphs -- eight queens problem,NPTEL-NOC IITM,129,00:28:00
+noc26-cs12,https://youtu.be/z6_POSb15N4,Abstract data types - Stacks,NPTEL-NOC IITM,146,00:48:45
+noc26-cs12,https://youtu.be/absS-230F7g,Abstract data types - Queues,NPTEL-NOC IITM,108,00:21:09
+noc26-cs12,https://youtu.be/BXtKG0i3Zc0,Binary trees: 1,NPTEL-NOC IITM,121,00:39:00
+noc26-cs12,https://youtu.be/dm_B-4u93R4,Binary trees: 2,NPTEL-NOC IITM,122,00:38:19
+noc26-cs12,https://youtu.be/wB6coGYmuHc,Binary search trees: 1,NPTEL-NOC IITM,138,00:32:43
+noc26-cs12,https://youtu.be/aLiK3DIVGaQ,Binary search trees: 2,NPTEL-NOC IITM,83,00:25:18
+noc26-cs12,https://youtu.be/q1rUnnEry40,AVL trees: 1,NPTEL-NOC IITM,158,00:48:36
+noc26-cs12,https://youtu.be/JQ6jV8bcUbc,AVL trees: 2,NPTEL-NOC IITM,36,00:37:54
+noc26-cs12,https://youtu.be/UBY3zHZ_tMA,Leftist heaps: 1,NPTEL-NOC IITM,47,00:34:09
+noc26-cs12,https://youtu.be/Qei4hXB5U9k,Leftist heaps: 2,NPTEL-NOC IITM,95,00:33:17
+noc26-cs12,https://youtu.be/B6SWecSdbJQ,Dynamic programming in Haskell,NPTEL-NOC IITM,179,01:16:28
+noc26-cs12,https://youtu.be/mQUu1qpVJxA,Immutable arrays using Data.Array,NPTEL-NOC IITM,102,00:34:08
+noc26-cs12,https://youtu.be/EAkHMT-Mfv4,Solving Sudoku -- an example of a full-fledged program development,NPTEL-NOC IITM,314,01:11:23

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title><%= title %></title>
+
+  <link
+    rel="stylesheet"
+    href="/style.css"
+  />
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+  Youtube Analytics Dashboard
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>Total Videos</h2>
+<p><%= data.length %></p>
+</div>
+
+<div class="card">
+
+<h2>Total Courses</h2>
+
+<p>
+<%= Object.keys(analytics).length %>
+</p>
+
+</div>
+
+</div>
+
+<div class="download-buttons">
+
+<a href="/download-csv">
+Download CSV
+</a>
+
+<a href="/download-excel">
+Download Excel
+</a>
+
+</div>
+
+<input
+  type="text"
+  id="search"
+  placeholder="Search Course ID..."
+>
+
+<table id="table">
+
+<thead>
+
+<tr>
+
+<th>Thumbnail</th>
+<th>Course ID</th>
+<th>Title</th>
+<th>Views</th>
+<th>Duration</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<% data.forEach(item => { %>
+
+<tr>
+
+<td>
+
+<img
+src="<%= item.Thumbnail %>"
+width="120"
+>
+
+</td>
+
+<td>
+<%= item["Course ID"] %>
+</td>
+
+<td>
+<%= item.Title %>
+</td>
+
+<td>
+<%= item.Views %>
+</td>
+
+<td>
+<%= item.Duration %>
+</td>
+
+</tr>
+
+<% }) %>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+const search =
+document.getElementById(
+"search"
+);
+
+search.addEventListener(
+"keyup",
+function() {
+
+const value =
+this.value.toLowerCase();
+
+const rows =
+document.querySelectorAll(
+"#table tbody tr"
+);
+
+rows.forEach((row) => {
+
+row.style.display =
+row.innerText
+.toLowerCase()
+.includes(value)
+
+? ""
+
+: "none";
+});
+});
+</script>
+
+</body>
+</html>
